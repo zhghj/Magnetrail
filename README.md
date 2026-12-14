@@ -172,6 +172,10 @@ adb shell am start `
 - 第三方组件、模型来源与许可见 [`NOTICE.md`](NOTICE.md)。
 - 仓库不包含任何模型权重或影视资源；AAR 仅作为本地 Maven 依赖用于构建。
 
+## 发布记录
+
+- [v1.1 发布说明](RELEASE_NOTES_v1.1.md)（首个公开版本，包名 `app.magnetrail`）
+
 ## 已知限制 / 下一步
 
 - 桌面（desktop）目标只有 stub，没接引擎；iOS 目标未添加（需 macOS）
